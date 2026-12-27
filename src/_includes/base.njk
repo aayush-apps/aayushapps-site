@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <title>{% if title %}{{ title }} | {% endif %}{{ site.name }}</title>
-<meta name="claude:search" content="Website of Aayush Apps, a maker of Android apps. Home page, a page for the Daily Accounts app with screenshots, its user manual and its privacy policy, in violet, saffron and cream.">
+<meta name="claude:search" content="Website of Aayush Apps, a maker of Android apps. Home page, a page for the Daily Accounts app with screenshots, its user manual and its privacy policy, in violet, saffron and cream, with a blue and green logo on white.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="{{ summary }}">
 <link rel="canonical" href="{{ site.url }}{{ '/' if page.url == '/index.html' else page.url }}">
-<link rel="icon" href="{{ '/img/favicon.svg' | rel(page.url) }}" type="image/svg+xml">
+<link rel="icon" href="{{ '/img/favicon.png' | rel(page.url) }}" type="image/png">
 <link rel="stylesheet" href="{{ '/css/site.css' | rel(page.url) }}">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header>
-  <a class="name" href="{{ '/index.html' | rel(page.url) }}">{{ site.name }}</a>
+  <a class="name" href="{{ '/index.html' | rel(page.url) }}"><img src="{{ '/img/logo-mark.png' | rel(page.url) }}" width="234" height="160" alt=""><span>Aayush <i>Apps</i></span></a>
   <nav aria-label="Main"><a href="{{ '/daily-accounts.html' | rel(page.url) }}"{% if 'daily-accounts' in page.url %} aria-current="page"{% endif %}>Daily Accounts</a><a href="#contact">Contact</a></nav>
 </header>
 <main id="main">
@@ -21,7 +21,7 @@
 </main>
 <footer id="contact">
   <div><h2>Questions or suggestions</h2><p><a href="mailto:{{ site.email }}">{{ site.email }}</a></p></div>
-  <p>{{ site.name }}, Pune, India</p>
+  <div class="logo"><img src="{{ '/img/logo.png' | rel(page.url) }}" width="640" height="421" alt="{{ site.name }}"><p>Pune, India</p></div>
 </footer>
 </body>
 </html>

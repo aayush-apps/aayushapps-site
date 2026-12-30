@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>{% if title %}{{ title }} | {% endif %}{{ site.name }}</title>
-<meta name="claude:search" content="Website of Aayush Apps, a maker of Android apps. Home page, a page for the Daily Accounts app with screenshots, its user manual and its privacy policy, in violet, saffron and cream, with a blue and green logo on white.">
+<meta name="claude:search" content="Website of Aayush Apps, a maker of Android apps. Home page, and pages for the Daily Accounts and Shabash apps with screenshots and privacy policies, in violet, saffron and cream, with a blue and green logo on white.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="{{ summary }}">
 <link rel="canonical" href="{{ site.url }}{{ '/' if page.url == '/index.html' else page.url }}">
@@ -14,7 +14,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header>
   <a class="name" href="{{ '/index.html' | rel(page.url) }}"><img src="{{ '/img/logo-mark.png' | rel(page.url) }}" width="234" height="160" alt=""><span>Aayush <i>Apps</i></span></a>
-  <nav aria-label="Main"><a href="{{ '/daily-accounts.html' | rel(page.url) }}"{% if 'daily-accounts' in page.url %} aria-current="page"{% endif %}>Daily Accounts</a><a href="#contact">Contact</a></nav>
+  <nav aria-label="Main"><a href="{{ '/daily-accounts.html' | rel(page.url) }}"{% if 'daily-accounts' in page.url %} aria-current="page"{% endif %}>Daily Accounts</a><a href="{{ '/shabash.html' | rel(page.url) }}"{% if 'shabash' in page.url %} aria-current="page"{% endif %}>Shabash</a><a href="#contact">Contact</a></nav>
 </header>
 <main id="main">
 {{ content | safe }}
